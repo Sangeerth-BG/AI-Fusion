@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+testpaths = ["backend/tests", "ml/tests"]
+pythonpath = [".", "backend"]
+markers = ["integration: requires a dedicated PostgreSQL test database"]
+
+[tool.ruff]
+line-length = 110

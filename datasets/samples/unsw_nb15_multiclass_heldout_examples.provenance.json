@@ -1,0 +1,21 @@
+{
+  "dataset": "unsw_nb15",
+  "classification_type": "multiclass",
+  "is_simulated": false,
+  "derivation": "Normalized measurement values and target copied from actual prepared held-out rows; no data generated.",
+  "prepared_source": "C:\\VS CODE\\Projects\\New folder\\fusion_1\\datasets\\processed\\unsw_full_multiclass\\test.csv",
+  "prepared_source_sha256": "f80687e24566e1a76cbce9979c19fdf683d58aa88173077580539e9de5e6655b",
+  "source_csv_rows": [
+    2,
+    60,
+    117,
+    1266,
+    8307,
+    12624,
+    16003,
+    49665,
+    51878,
+    52242
+  ],
+  "purpose": "Small functional upload examples; not a representative performance sample."
+}

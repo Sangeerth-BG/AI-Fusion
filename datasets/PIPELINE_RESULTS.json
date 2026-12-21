@@ -1,0 +1,1983 @@
+{
+  "updated_at_utc": "2026-12-02T08:29:22.465326+00:00",
+  "scope": "Semester III only",
+  "models": [
+    {
+      "dataset": "cicids2017",
+      "classification_type": "multiclass",
+      "algorithm": "random_forest",
+      "metadata_path": "C:\\VS CODE\\Projects\\New folder\\fusion_1\\trained_models\\cicids2017\\random_forest_multiclass_20261202T082117213605Z\\metadata.json",
+      "counts": {
+        "train": 1613413,
+        "validation": 403348,
+        "test": 504205
+      },
+      "metrics": {
+        "accuracy": 0.9784710583988655,
+        "balanced_accuracy": 0.9096806050946633,
+        "precision": 0.9968648127073069,
+        "recall": 0.9784710583988655,
+        "f1": 0.9870783114380962,
+        "macro_f1": 0.7464701706212122,
+        "weighted_f1": 0.9870783114380962,
+        "roc_auc": 0.9989164252048128,
+        "pr_auc": 0.8132754940731818,
+        "inference_latency_ms": 0.0062417447268479104,
+        "classification_report": {
+          "Bot": {
+            "precision": 0.0486675841361191,
+            "recall": 0.9923469387755102,
+            "f1-score": 0.09278473464519976,
+            "support": 392.0
+          },
+          "DDoS": {
+            "precision": 0.9989063781588096,
+            "recall": 0.9989063781588096,
+            "f1-score": 0.9989063781588096,
+            "support": 25603.0
+          },
+          "DoS GoldenEye": {
+            "precision": 0.9538030797946804,
+            "recall": 0.9931972789115646,
+            "f1-score": 0.9731016424660796,
+            "support": 2058.0
+          },
+          "DoS Hulk": {
+            "precision": 0.9916830310731201,
+            "recall": 0.9940944881889764,
+            "f1-score": 0.9928872954374602,
+            "support": 34544.0
+          },
+          "DoS Slowhttptest": {
+            "precision": 0.9409627611262489,
+            "recall": 0.9894937917860553,
+            "f1-score": 0.9646182495344506,
+            "support": 1047.0
+          },
+          "DoS slowloris": {
+            "precision": 0.9916434540389972,
+            "recall": 0.9907235621521335,
+            "f1-score": 0.9911832946635731,
+            "support": 1078.0
+          },
+          "FTP-Patator": {
+            "precision": 1.0,
+            "recall": 0.9991575400168492,
+            "f1-score": 0.9995785924989464,
+            "support": 1187.0
+          },
+          "Heartbleed": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "Infiltration": {
+            "precision": 1.0,
+            "recall": 0.625,
+            "f1-score": 0.7692307692307693,
+            "support": 8.0
+          },
+          "Normal": {
+            "precision": 0.9995134236392977,
+            "recall": 0.9752432257048654,
+            "f1-score": 0.9872291816098283,
+            "support": 419158.0
+          },
+          "PortScan": {
+            "precision": 0.9947037404832837,
+            "recall": 0.9987812984710835,
+            "f1-score": 0.9967383492730388,
+            "support": 18052.0
+          },
+          "SSH-Patator": {
+            "precision": 0.9106382978723404,
+            "recall": 0.9968944099378882,
+            "f1-score": 0.9518161601186064,
+            "support": 644.0
+          },
+          "Web Attack � Brute Force": {
+            "precision": 0.18111254851228978,
+            "recall": 0.4745762711864407,
+            "f1-score": 0.26217228464419473,
+            "support": 295.0
+          },
+          "Web Attack � Sql Injection": {
+            "precision": 0.05714285714285714,
+            "recall": 0.8,
+            "f1-score": 0.10666666666666667,
+            "support": 5.0
+          },
+          "Web Attack � XSS": {
+            "precision": 0.05905077262693157,
+            "recall": 0.816793893129771,
+            "f1-score": 0.11013896037056099,
+            "support": 131.0
+          },
+          "accuracy": 0.9784710583988655,
+          "macro avg": {
+            "precision": 0.7418551952403317,
+            "recall": 0.9096806050946633,
+            "f1-score": 0.7464701706212122,
+            "support": 504205.0
+          },
+          "weighted avg": {
+            "precision": 0.9968648127073069,
+            "recall": 0.9784710583988655,
+            "f1-score": 0.9870783114380962,
+            "support": 504205.0
+          }
+        },
+        "per_class_error_rates": {
+          "Bot": {
+            "false_positive_rate": 0.015092901532910027,
+            "false_negative_rate": 0.007653061224489796
+          },
+          "DDoS": {
+            "false_positive_rate": 5.850372543365886e-05,
+            "false_negative_rate": 0.0010936218411904855
+          },
+          "DoS GoldenEye": {
+            "false_positive_rate": 0.00019715342320077587,
+            "false_negative_rate": 0.006802721088435374
+          },
+          "DoS Hulk": {
+            "false_positive_rate": 0.0006132082502059997,
+            "false_negative_rate": 0.005905511811023622
+          },
+          "DoS Slowhttptest": {
+            "false_positive_rate": 0.00012918407339245326,
+            "false_negative_rate": 0.010506208213944603
+          },
+          "DoS slowloris": {
+            "false_positive_rate": 1.788812764967891e-05,
+            "false_negative_rate": 0.00927643784786642
+          },
+          "FTP-Patator": {
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0008424599831508003
+          },
+          "Heartbleed": {
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0
+          },
+          "Infiltration": {
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.375
+          },
+          "Normal": {
+            "false_positive_rate": 0.0023398826531212153,
+            "false_negative_rate": 0.02475677429513453
+          },
+          "PortScan": {
+            "false_positive_rate": 0.00019746869812589863,
+            "false_negative_rate": 0.0012187015289164636
+          },
+          "SSH-Patator": {
+            "false_positive_rate": 0.00012510897388796988,
+            "false_negative_rate": 0.003105590062111801
+          },
+          "Web Attack � Brute Force": {
+            "false_positive_rate": 0.0012561766982199202,
+            "false_negative_rate": 0.5254237288135594
+          },
+          "Web Attack � Sql Injection": {
+            "false_positive_rate": 0.00013090043633478778,
+            "false_negative_rate": 0.2
+          },
+          "Web Attack � XSS": {
+            "false_positive_rate": 0.00338243987985891,
+            "false_negative_rate": 0.183206106870229
+          }
+        },
+        "confusion_matrix": [
+          [
+            389,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            25575,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            28,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2044,
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            34340,
+            0,
+            0,
+            0,
+            0,
+            0,
+            132,
+            0,
+            0,
+            0,
+            49,
+            23
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            1036,
+            4,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            2,
+            1068,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1186,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            7604,
+            28,
+            96,
+            271,
+            61,
+            5,
+            0,
+            0,
+            0,
+            408781,
+            96,
+            62,
+            611,
+            3,
+            1540
+          ],
+          [
+            0,
+            0,
+            0,
+            13,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            18030,
+            0,
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            642,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            140,
+            13,
+            139
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            21,
+            0,
+            107
+          ]
+        ]
+      },
+      "class_labels": [
+        "Bot",
+        "DDoS",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "Heartbleed",
+        "Infiltration",
+        "Normal",
+        "PortScan",
+        "SSH-Patator",
+        "Web Attack � Brute Force",
+        "Web Attack � Sql Injection",
+        "Web Attack � XSS"
+      ],
+      "training_duration": 254.0922933999973,
+      "data_quality": {
+        "conflicting_vectors": 698,
+        "conflicting_raw_rows": 7020,
+        "by_source_role": {
+          "train": {
+            "vectors": 698,
+            "raw_rows": 7020
+          }
+        },
+        "policy": "quarantine",
+        "decision": "Quarantine every occurrence; never choose or manufacture a target label.",
+        "index": "datasets\\processed\\cicids_full_multiclass\\preparation_index.sqlite3",
+        "raw_rows": {
+          "train": 2830743
+        },
+        "test_overlap_vectors": 0,
+        "test_overlap_raw_rows": 0,
+        "unambiguous_duplicate_rows_removed": 302757,
+        "retained_unique_vectors": 2520966
+      },
+      "shap_additivity_max_absolute_residual": 7.105427357601002e-14,
+      "registry_id": "85a8c59b-6947-4882-bc52-980103f404dc"
+    },
+    {
+      "dataset": "cicids2017",
+      "classification_type": "multiclass",
+      "algorithm": "xgboost",
+      "metadata_path": "C:\\VS CODE\\Projects\\New folder\\fusion_1\\trained_models\\cicids2017\\xgboost_multiclass_20261202T082744315236Z\\metadata.json",
+      "counts": {
+        "train": 1613413,
+        "validation": 403348,
+        "test": 504205
+      },
+      "metrics": {
+        "accuracy": 0.9983538441705259,
+        "balanced_accuracy": 0.9327566223719249,
+        "precision": 0.9986739080418872,
+        "recall": 0.9983538441705259,
+        "f1": 0.9984617143184489,
+        "macro_f1": 0.8855289063600386,
+        "weighted_f1": 0.9984617143184489,
+        "roc_auc": 0.9999544712802688,
+        "pr_auc": 0.9101922014462349,
+        "inference_latency_ms": 0.009173160123367255,
+        "classification_report": {
+          "Bot": {
+            "precision": 0.5842026825633383,
+            "recall": 1.0,
+            "f1-score": 0.7375352775164629,
+            "support": 392.0
+          },
+          "DDoS": {
+            "precision": 0.9980898175580851,
+            "recall": 1.0,
+            "f1-score": 0.9990439957077358,
+            "support": 25603.0
+          },
+          "DoS GoldenEye": {
+            "precision": 0.9790276453765491,
+            "recall": 0.9980563654033042,
+            "f1-score": 0.9884504331087585,
+            "support": 2058.0
+          },
+          "DoS Hulk": {
+            "precision": 0.9982357704766311,
+            "recall": 0.9991604909680407,
+            "f1-score": 0.9986979166666666,
+            "support": 34544.0
+          },
+          "DoS Slowhttptest": {
+            "precision": 0.9576036866359448,
+            "recall": 0.9923591212989494,
+            "f1-score": 0.974671669793621,
+            "support": 1047.0
+          },
+          "DoS slowloris": {
+            "precision": 0.9753649635036497,
+            "recall": 0.9916512059369202,
+            "f1-score": 0.983440662373505,
+            "support": 1078.0
+          },
+          "FTP-Patator": {
+            "precision": 0.9949706621961442,
+            "recall": 1.0,
+            "f1-score": 0.9974789915966387,
+            "support": 1187.0
+          },
+          "Heartbleed": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "Infiltration": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 8.0
+          },
+          "Normal": {
+            "precision": 0.9999713300012424,
+            "recall": 0.9985351585798196,
+            "f1-score": 0.9992527282580929,
+            "support": 419158.0
+          },
+          "PortScan": {
+            "precision": 0.9945963828848698,
+            "recall": 0.9992244626634168,
+            "f1-score": 0.9969050513982536,
+            "support": 18052.0
+          },
+          "SSH-Patator": {
+            "precision": 0.9953632148377125,
+            "recall": 1.0,
+            "f1-score": 0.9976762199845082,
+            "support": 644.0
+          },
+          "Web Attack � Brute Force": {
+            "precision": 0.7316176470588235,
+            "recall": 0.6745762711864407,
+            "f1-score": 0.7019400352733686,
+            "support": 295.0
+          },
+          "Web Attack � Sql Injection": {
+            "precision": 0.4166666666666667,
+            "recall": 1.0,
+            "f1-score": 0.5882352941176471,
+            "support": 5.0
+          },
+          "Web Attack � XSS": {
+            "precision": 0.3811881188118812,
+            "recall": 0.5877862595419847,
+            "f1-score": 0.4624624624624625,
+            "support": 131.0
+          },
+          "accuracy": 0.9983538441705259,
+          "macro avg": {
+            "precision": 0.867126572571436,
+            "recall": 0.9327566223719249,
+            "f1-score": 0.8855289063600386,
+            "support": 504205.0
+          },
+          "weighted avg": {
+            "precision": 0.9986739080418872,
+            "recall": 0.9983538441705259,
+            "f1-score": 0.9984617143184489,
+            "support": 504205.0
+          }
+        },
+        "per_class_error_rates": {
+          "Bot": {
+            "false_positive_rate": 0.0005537768973805757,
+            "false_negative_rate": 0.0
+          },
+          "DDoS": {
+            "false_positive_rate": 0.00010238151950890301,
+            "false_negative_rate": 0.0
+          },
+          "DoS GoldenEye": {
+            "false_positive_rate": 8.762374364478927e-05,
+            "false_negative_rate": 0.001943634596695821
+          },
+          "DoS Hulk": {
+            "false_positive_rate": 0.00012988091410613188,
+            "false_negative_rate": 0.0008395090319592404
+          },
+          "DoS Slowhttptest": {
+            "false_positive_rate": 9.14225750161977e-05,
+            "false_negative_rate": 0.007640878701050621
+          },
+          "DoS slowloris": {
+            "false_positive_rate": 5.3664382949036725e-05,
+            "false_negative_rate": 0.008348794063079777
+          },
+          "FTP-Patator": {
+            "false_positive_rate": 1.1928002576448557e-05,
+            "false_negative_rate": 0.0
+          },
+          "Heartbleed": {
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0
+          },
+          "Infiltration": {
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.25
+          },
+          "Normal": {
+            "false_positive_rate": 0.0001410984514444954,
+            "false_negative_rate": 0.001464841420180457
+          },
+          "PortScan": {
+            "false_positive_rate": 0.00020158262933685486,
+            "false_negative_rate": 0.0007755373365832041
+          },
+          "SSH-Patator": {
+            "false_positive_rate": 5.957570185141422e-06,
+            "false_negative_rate": 0.0
+          },
+          "Web Attack � Brute Force": {
+            "false_positive_rate": 0.00014486713897322935,
+            "false_negative_rate": 0.3254237288135593
+          },
+          "Web Attack � Sql Injection": {
+            "false_positive_rate": 1.3883379611265371e-05,
+            "false_negative_rate": 0.0
+          },
+          "Web Attack � XSS": {
+            "false_positive_rate": 0.00024797946333276463,
+            "false_negative_rate": 0.4122137404580153
+          }
+        },
+        "confusion_matrix": [
+          [
+            392,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            25603,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2054,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            26,
+            34515,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1039,
+            5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            4,
+            1069,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1187,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            279,
+            48,
+            17,
+            52,
+            40,
+            21,
+            6,
+            0,
+            0,
+            418544,
+            98,
+            3,
+            15,
+            4,
+            31
+          ],
+          [
+            0,
+            0,
+            0,
+            7,
+            1,
+            1,
+            0,
+            0,
+            0,
+            2,
+            18038,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            644,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            199,
+            2,
+            94
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            53,
+            0,
+            77
+          ]
+        ]
+      },
+      "class_labels": [
+        "Bot",
+        "DDoS",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "Heartbleed",
+        "Infiltration",
+        "Normal",
+        "PortScan",
+        "SSH-Patator",
+        "Web Attack � Brute Force",
+        "Web Attack � Sql Injection",
+        "Web Attack � XSS"
+      ],
+      "training_duration": 255.19966009999916,
+      "data_quality": {
+        "conflicting_vectors": 698,
+        "conflicting_raw_rows": 7020,
+        "by_source_role": {
+          "train": {
+            "vectors": 698,
+            "raw_rows": 7020
+          }
+        },
+        "policy": "quarantine",
+        "decision": "Quarantine every occurrence; never choose or manufacture a target label.",
+        "index": "datasets\\processed\\cicids_full_multiclass\\preparation_index.sqlite3",
+        "raw_rows": {
+          "train": 2830743
+        },
+        "test_overlap_vectors": 0,
+        "test_overlap_raw_rows": 0,
+        "unambiguous_duplicate_rows_removed": 302757,
+        "retained_unique_vectors": 2520966
+      },
+      "shap_additivity_max_absolute_residual": 4.76837158203125e-06,
+      "registry_id": "83b1f979-8688-4a09-8d00-2bdf375836f0"
+    },
+    {
+      "dataset": "cicids2017",
+      "classification_type": "binary",
+      "algorithm": "random_forest",
+      "metadata_path": "C:\\VS CODE\\Projects\\New folder\\fusion_1\\trained_models\\cicids2017\\random_forest_binary_20261202T081224090485Z\\metadata.json",
+      "counts": {
+        "train": 1613418,
+        "validation": 403353,
+        "test": 504195
+      },
+      "metrics": {
+        "accuracy": 0.9986572655421018,
+        "balanced_accuracy": 0.9977160469736039,
+        "precision": 0.998657592087031,
+        "recall": 0.9986572655421018,
+        "f1": 0.9986574133812107,
+        "macro_f1": 0.997606431446458,
+        "weighted_f1": 0.9986574133812107,
+        "roc_auc": 0.9999411361772035,
+        "pr_auc": 0.9998454514451475,
+        "inference_latency_ms": 0.00463180674144237,
+        "classification_report": {
+          "Malicious": {
+            "precision": 0.9957453810352123,
+            "recall": 0.9962957300939591,
+            "f1-score": 0.9960204795410326,
+            "support": 85037.0
+          },
+          "Normal": {
+            "precision": 0.9992484091326641,
+            "recall": 0.9991363638532487,
+            "f1-score": 0.9991923833518834,
+            "support": 419158.0
+          },
+          "accuracy": 0.9986572655421018,
+          "macro avg": {
+            "precision": 0.9974968950839382,
+            "recall": 0.9977160469736039,
+            "f1-score": 0.997606431446458,
+            "support": 504195.0
+          },
+          "weighted avg": {
+            "precision": 0.998657592087031,
+            "recall": 0.9986572655421018,
+            "f1-score": 0.9986574133812107,
+            "support": 504195.0
+          }
+        },
+        "per_class_error_rates": {
+          "Malicious": {
+            "false_positive_rate": 0.0008636361467513443,
+            "false_negative_rate": 0.0037042699060409
+          },
+          "Normal": {
+            "false_positive_rate": 0.0037042699060409,
+            "false_negative_rate": 0.0008636361467513443
+          }
+        },
+        "confusion_matrix": [
+          [
+            84722,
+            315
+          ],
+          [
+            362,
+            418796
+          ]
+        ]
+      },
+      "class_labels": [
+        "Malicious",
+        "Normal"
+      ],
+      "training_duration": 428.37436300000263,
+      "data_quality": {
+        "conflicting_vectors": 698,
+        "conflicting_raw_rows": 7020,
+        "by_source_role": {
+          "train": {
+            "vectors": 698,
+            "raw_rows": 7020
+          }
+        },
+        "policy": "quarantine",
+        "decision": "Quarantine every occurrence; never choose or manufacture a target label.",
+        "index": "datasets\\processed\\cicids_full_binary\\preparation_index.sqlite3",
+        "raw_rows": {
+          "train": 2830743
+        },
+        "test_overlap_vectors": 0,
+        "test_overlap_raw_rows": 0,
+        "unambiguous_duplicate_rows_removed": 302757,
+        "retained_unique_vectors": 2520966
+      },
+      "shap_additivity_max_absolute_residual": 4.064380532435227e-13,
+      "registry_id": "d978678e-4dcf-459a-a831-be8e54b2e347"
+    },
+    {
+      "dataset": "cicids2017",
+      "classification_type": "binary",
+      "algorithm": "xgboost",
+      "metadata_path": "C:\\VS CODE\\Projects\\New folder\\fusion_1\\trained_models\\cicids2017\\xgboost_binary_20261202T081501442331Z\\metadata.json",
+      "counts": {
+        "train": 1613418,
+        "validation": 403353,
+        "test": 504195
+      },
+      "metrics": {
+        "accuracy": 0.9989825365186089,
+        "balanced_accuracy": 0.9992099557340823,
+        "precision": 0.9989872744819128,
+        "recall": 0.9989825365186089,
+        "f1": 0.9989835750077107,
+        "macro_f1": 0.9981895681033343,
+        "weighted_f1": 0.9989835750077107,
+        "roc_auc": 0.99997075010412,
+        "pr_auc": 0.9999228339195603,
+        "inference_latency_ms": 0.0014966219419049573,
+        "classification_report": {
+          "Malicious": {
+            "precision": 0.9944427545218429,
+            "recall": 0.9995531356938744,
+            "f1-score": 0.996991396449496,
+            "support": 85037.0
+          },
+          "Normal": {
+            "precision": 0.9999092474463903,
+            "recall": 0.9988667757742904,
+            "f1-score": 0.9993877397571725,
+            "support": 419158.0
+          },
+          "accuracy": 0.9989825365186089,
+          "macro avg": {
+            "precision": 0.9971760009841166,
+            "recall": 0.9992099557340823,
+            "f1-score": 0.9981895681033343,
+            "support": 504195.0
+          },
+          "weighted avg": {
+            "precision": 0.9989872744819128,
+            "recall": 0.9989825365186089,
+            "f1-score": 0.9989835750077107,
+            "support": 504195.0
+          }
+        },
+        "per_class_error_rates": {
+          "Malicious": {
+            "false_positive_rate": 0.001133224225709637,
+            "false_negative_rate": 0.00044686430612556885
+          },
+          "Normal": {
+            "false_positive_rate": 0.00044686430612556885,
+            "false_negative_rate": 0.001133224225709637
+          }
+        },
+        "confusion_matrix": [
+          [
+            84999,
+            38
+          ],
+          [
+            475,
+            418683
+          ]
+        ]
+      },
+      "class_labels": [
+        "Malicious",
+        "Normal"
+      ],
+      "training_duration": 58.29396209999686,
+      "data_quality": {
+        "conflicting_vectors": 698,
+        "conflicting_raw_rows": 7020,
+        "by_source_role": {
+          "train": {
+            "vectors": 698,
+            "raw_rows": 7020
+          }
+        },
+        "policy": "quarantine",
+        "decision": "Quarantine every occurrence; never choose or manufacture a target label.",
+        "index": "datasets\\processed\\cicids_full_binary\\preparation_index.sqlite3",
+        "raw_rows": {
+          "train": 2830743
+        },
+        "test_overlap_vectors": 0,
+        "test_overlap_raw_rows": 0,
+        "unambiguous_duplicate_rows_removed": 302757,
+        "retained_unique_vectors": 2520966
+      },
+      "shap_additivity_max_absolute_residual": 1.430511474609375e-06,
+      "registry_id": "57afe6df-afae-4a4e-ad25-1a893d446d37"
+    },
+    {
+      "dataset": "unsw_nb15",
+      "classification_type": "multiclass",
+      "algorithm": "random_forest",
+      "metadata_path": "C:\\VS CODE\\Projects\\New folder\\fusion_1\\trained_models\\unsw_nb15\\random_forest_multiclass_20261202T073932775453Z\\metadata.json",
+      "counts": {
+        "test": 52283,
+        "train": 79410,
+        "validation": 19858
+      },
+      "metrics": {
+        "accuracy": 0.6498096895740489,
+        "balanced_accuracy": 0.6522094339699089,
+        "precision": 0.8758800649590682,
+        "recall": 0.6498096895740489,
+        "f1": 0.7115679115052124,
+        "macro_f1": 0.4838071125851705,
+        "weighted_f1": 0.7115679115052124,
+        "roc_auc": 0.9638390828538173,
+        "pr_auc": 0.5630521492127212,
+        "inference_latency_ms": 0.010733720329771657,
+        "classification_report": {
+          "Analysis": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 58.0
+          },
+          "Backdoor": {
+            "precision": 0.425,
+            "recall": 0.5964912280701754,
+            "f1-score": 0.49635036496350365,
+            "support": 57.0
+          },
+          "DoS": {
+            "precision": 0.3913658881811748,
+            "recall": 0.48128807658833767,
+            "f1-score": 0.43169398907103823,
+            "support": 1149.0
+          },
+          "Exploits": {
+            "precision": 0.826130992572586,
+            "recall": 0.6950717227666524,
+            "f1-score": 0.7549556498264558,
+            "support": 7041.0
+          },
+          "Fuzzers": {
+            "precision": 0.24692324108984848,
+            "recall": 0.8040305767894371,
+            "f1-score": 0.3778164798084249,
+            "support": 4317.0
+          },
+          "Generic": {
+            "precision": 0.9985601151907847,
+            "recall": 0.8209529446581829,
+            "f1-score": 0.9010881923014455,
+            "support": 3379.0
+          },
+          "Normal": {
+            "precision": 0.9994961962819285,
+            "recall": 0.5893589210385598,
+            "f1-score": 0.7414924034310703,
+            "support": 33662.0
+          },
+          "Reconnaissance": {
+            "precision": 0.6170148349984862,
+            "recall": 0.920921825576141,
+            "f1-score": 0.7389412617839014,
+            "support": 2213.0
+          },
+          "Shellcode": {
+            "precision": 0.13286713286713286,
+            "recall": 0.9395604395604396,
+            "f1-score": 0.23281143635125937,
+            "support": 364.0
+          },
+          "Worms": {
+            "precision": 0.0926517571884984,
+            "recall": 0.6744186046511628,
+            "f1-score": 0.16292134831460675,
+            "support": 43.0
+          },
+          "accuracy": 0.6498096895740489,
+          "macro avg": {
+            "precision": 0.47300101583704396,
+            "recall": 0.6522094339699089,
+            "f1-score": 0.4838071125851705,
+            "support": 52283.0
+          },
+          "weighted avg": {
+            "precision": 0.8758800649590682,
+            "recall": 0.6498096895740489,
+            "f1-score": 0.7115679115052124,
+            "support": 52283.0
+          }
+        },
+        "per_class_error_rates": {
+          "Analysis": {
+            "false_positive_rate": 0.03814265198659646,
+            "false_negative_rate": 1.0
+          },
+          "Backdoor": {
+            "false_positive_rate": 0.0008807873472982806,
+            "false_negative_rate": 0.40350877192982454
+          },
+          "DoS": {
+            "false_positive_rate": 0.016818555168772245,
+            "false_negative_rate": 0.5187119234116623
+          },
+          "Exploits": {
+            "false_positive_rate": 0.02276645594801291,
+            "false_negative_rate": 0.30492827723334753
+          },
+          "Fuzzers": {
+            "false_positive_rate": 0.22069799441270901,
+            "false_negative_rate": 0.1959694232105629
+          },
+          "Generic": {
+            "false_positive_rate": 8.179290037624735e-05,
+            "false_negative_rate": 0.1790470553418171
+          },
+          "Normal": {
+            "false_positive_rate": 0.0005370280865689275,
+            "false_negative_rate": 0.4106410789614402
+          },
+          "Reconnaissance": {
+            "false_positive_rate": 0.025264629518673858,
+            "false_negative_rate": 0.07907817442385902
+          },
+          "Shellcode": {
+            "false_positive_rate": 0.042990042181089774,
+            "false_negative_rate": 0.06043956043956044
+          },
+          "Worms": {
+            "false_positive_rate": 0.005436447166921899,
+            "false_negative_rate": 0.32558139534883723
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            4,
+            52,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            34,
+            5,
+            3,
+            3,
+            0,
+            0,
+            0,
+            10,
+            2
+          ],
+          [
+            24,
+            7,
+            553,
+            318,
+            47,
+            1,
+            1,
+            45,
+            136,
+            17
+          ],
+          [
+            72,
+            22,
+            661,
+            4894,
+            248,
+            3,
+            3,
+            480,
+            432,
+            226
+          ],
+          [
+            0,
+            1,
+            16,
+            52,
+            3471,
+            0,
+            3,
+            139,
+            626,
+            9
+          ],
+          [
+            1,
+            8,
+            113,
+            313,
+            56,
+            2774,
+            0,
+            5,
+            102,
+            7
+          ],
+          [
+            1895,
+            4,
+            56,
+            259,
+            10208,
+            0,
+            19839,
+            585,
+            806,
+            10
+          ],
+          [
+            0,
+            3,
+            5,
+            27,
+            11,
+            0,
+            2,
+            2038,
+            114,
+            13
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            10,
+            0,
+            0,
+            11,
+            342,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            6,
+            2,
+            0,
+            0,
+            0,
+            6,
+            29
+          ]
+        ]
+      },
+      "class_labels": [
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance",
+        "Shellcode",
+        "Worms"
+      ],
+      "training_duration": 16.267348599998513,
+      "data_quality": {
+        "conflicting_vectors": 2347,
+        "conflicting_raw_rows": 39337,
+        "by_source_role": {
+          "test": {
+            "vectors": 575,
+            "raw_rows": 8809
+          },
+          "train": {
+            "vectors": 1772,
+            "raw_rows": 30528
+          }
+        },
+        "policy": "quarantine",
+        "decision": "Quarantine every occurrence; never choose or manufacture a target label.",
+        "index": "datasets\\processed\\unsw_full_multiclass\\preparation_index.sqlite3",
+        "raw_rows": {
+          "train": 175341,
+          "test": 82332
+        },
+        "test_overlap_vectors": 1088,
+        "test_overlap_raw_rows": 4208,
+        "unambiguous_duplicate_rows_removed": 62577,
+        "retained_unique_vectors": 151551
+      },
+      "shap_additivity_max_absolute_residual": 1.4432899320127035e-15,
+      "registry_id": "9e099f07-95cf-4f34-969c-b6530cf2faa9"
+    },
+    {
+      "dataset": "unsw_nb15",
+      "classification_type": "multiclass",
+      "algorithm": "xgboost",
+      "metadata_path": "C:\\VS CODE\\Projects\\New folder\\fusion_1\\trained_models\\unsw_nb15\\xgboost_multiclass_20261202T074014543130Z\\metadata.json",
+      "counts": {
+        "test": 52283,
+        "train": 79410,
+        "validation": 19858
+      },
+      "metrics": {
+        "accuracy": 0.6601954746284643,
+        "balanced_accuracy": 0.69872618330513,
+        "precision": 0.8777158218932974,
+        "recall": 0.6601954746284643,
+        "f1": 0.718748354506567,
+        "macro_f1": 0.5449651694727269,
+        "weighted_f1": 0.718748354506567,
+        "roc_auc": 0.9703932385406878,
+        "pr_auc": 0.6344621980729134,
+        "inference_latency_ms": 0.020408970410968178,
+        "classification_report": {
+          "Analysis": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 58.0
+          },
+          "Backdoor": {
+            "precision": 0.2867647058823529,
+            "recall": 0.6842105263157895,
+            "f1-score": 0.40414507772020725,
+            "support": 57.0
+          },
+          "DoS": {
+            "precision": 0.3124141090242785,
+            "recall": 0.5935596170583116,
+            "f1-score": 0.40936374549819926,
+            "support": 1149.0
+          },
+          "Exploits": {
+            "precision": 0.81435359659184,
+            "recall": 0.705865644084647,
+            "f1-score": 0.756238587948874,
+            "support": 7041.0
+          },
+          "Fuzzers": {
+            "precision": 0.24406106661189841,
+            "recall": 0.8258049571461663,
+            "f1-score": 0.3767702388501374,
+            "support": 4317.0
+          },
+          "Generic": {
+            "precision": 0.9665792922673656,
+            "recall": 0.8730393607576206,
+            "f1-score": 0.9174311926605505,
+            "support": 3379.0
+          },
+          "Normal": {
+            "precision": 0.9975431207380666,
+            "recall": 0.5910225179727883,
+            "f1-score": 0.7422676566056039,
+            "support": 33662.0
+          },
+          "Reconnaissance": {
+            "precision": 0.8075546719681909,
+            "recall": 0.9177586985991866,
+            "f1-score": 0.8591370558375635,
+            "support": 2213.0
+          },
+          "Shellcode": {
+            "precision": 0.19475446428571427,
+            "recall": 0.9587912087912088,
+            "f1-score": 0.323747680890538,
+            "support": 364.0
+          },
+          "Worms": {
+            "precision": 0.5454545454545454,
+            "recall": 0.8372093023255814,
+            "f1-score": 0.6605504587155964,
+            "support": 43.0
+          },
+          "accuracy": 0.6601954746284643,
+          "macro avg": {
+            "precision": 0.5169479572824253,
+            "recall": 0.69872618330513,
+            "f1-score": 0.5449651694727269,
+            "support": 52283.0
+          },
+          "weighted avg": {
+            "precision": 0.8777158218932974,
+            "recall": 0.6601954746284643,
+            "f1-score": 0.718748354506567,
+            "support": 52283.0
+          }
+        },
+        "per_class_error_rates": {
+          "Analysis": {
+            "false_positive_rate": 0.036093824796553375,
+            "false_negative_rate": 1.0
+          },
+          "Backdoor": {
+            "false_positive_rate": 0.0018573124497376786,
+            "false_negative_rate": 0.3157894736842105
+          },
+          "DoS": {
+            "false_positive_rate": 0.02935424570735714,
+            "false_negative_rate": 0.40644038294168844
+          },
+          "Exploits": {
+            "false_positive_rate": 0.025043101542814198,
+            "false_negative_rate": 0.2941343559153529
+          },
+          "Fuzzers": {
+            "false_positive_rate": 0.23020472834924738,
+            "false_negative_rate": 0.1741950428538337
+          },
+          "Generic": {
+            "false_positive_rate": 0.002085718959594307,
+            "false_negative_rate": 0.1269606392423794
+          },
+          "Normal": {
+            "false_positive_rate": 0.002631437624187745,
+            "false_negative_rate": 0.4089774820272117
+          },
+          "Reconnaissance": {
+            "false_positive_rate": 0.009666466946275215,
+            "false_negative_rate": 0.08224130140081337
+          },
+          "Shellcode": {
+            "false_positive_rate": 0.027793293399333577,
+            "false_negative_rate": 0.04120879120879121
+          },
+          "Worms": {
+            "false_positive_rate": 0.0005742725880551302,
+            "false_negative_rate": 0.16279069767441862
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            12,
+            29,
+            0,
+            0,
+            17,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            39,
+            8,
+            4,
+            1,
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            8,
+            7,
+            682,
+            306,
+            24,
+            14,
+            3,
+            26,
+            79,
+            0
+          ],
+          [
+            41,
+            51,
+            1033,
+            4970,
+            122,
+            63,
+            17,
+            426,
+            301,
+            17
+          ],
+          [
+            0,
+            7,
+            83,
+            201,
+            3565,
+            17,
+            10,
+            13,
+            419,
+            2
+          ],
+          [
+            1,
+            11,
+            133,
+            215,
+            27,
+            2950,
+            1,
+            1,
+            35,
+            5
+          ],
+          [
+            1835,
+            6,
+            212,
+            332,
+            10855,
+            5,
+            19895,
+            16,
+            502,
+            4
+          ],
+          [
+            0,
+            12,
+            20,
+            41,
+            6,
+            2,
+            0,
+            2031,
+            99,
+            2
+          ],
+          [
+            0,
+            3,
+            0,
+            2,
+            7,
+            0,
+            1,
+            2,
+            349,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            1,
+            0,
+            0,
+            3,
+            36
+          ]
+        ]
+      },
+      "class_labels": [
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Normal",
+        "Reconnaissance",
+        "Shellcode",
+        "Worms"
+      ],
+      "training_duration": 30.006737499999872,
+      "data_quality": {
+        "conflicting_vectors": 2347,
+        "conflicting_raw_rows": 39337,
+        "by_source_role": {
+          "test": {
+            "vectors": 575,
+            "raw_rows": 8809
+          },
+          "train": {
+            "vectors": 1772,
+            "raw_rows": 30528
+          }
+        },
+        "policy": "quarantine",
+        "decision": "Quarantine every occurrence; never choose or manufacture a target label.",
+        "index": "datasets\\processed\\unsw_full_multiclass\\preparation_index.sqlite3",
+        "raw_rows": {
+          "train": 175341,
+          "test": 82332
+        },
+        "test_overlap_vectors": 1088,
+        "test_overlap_raw_rows": 4208,
+        "unambiguous_duplicate_rows_removed": 62577,
+        "retained_unique_vectors": 151551
+      },
+      "shap_additivity_max_absolute_residual": 3.814697265625e-06,
+      "registry_id": "52094b04-bcd0-4aa0-9157-47e91f2f1a35"
+    },
+    {
+      "dataset": "unsw_nb15",
+      "classification_type": "binary",
+      "algorithm": "random_forest",
+      "metadata_path": "C:\\VS CODE\\Projects\\New folder\\fusion_1\\trained_models\\unsw_nb15\\random_forest_binary_20261202T074200019625Z\\metadata.json",
+      "counts": {
+        "test": 52640,
+        "train": 80648,
+        "validation": 20163
+      },
+      "metrics": {
+        "accuracy": 0.7777545592705167,
+        "balanced_accuracy": 0.8245734318550486,
+        "precision": 0.8587771357576462,
+        "recall": 0.7777545592705167,
+        "f1": 0.7807616950635543,
+        "macro_f1": 0.7768920270252611,
+        "weighted_f1": 0.7807616950635543,
+        "roc_auc": 0.9622484310703419,
+        "pr_auc": 0.96043040716504,
+        "inference_latency_ms": 0.0075511873100475475,
+        "classification_report": {
+          "Malicious": {
+            "precision": 0.619763730297147,
+            "recall": 0.9924122668352829,
+            "f1-score": 0.7630198310612353,
+            "support": 18978.0
+          },
+          "Normal": {
+            "precision": 0.9935283807469327,
+            "recall": 0.6567345968748143,
+            "f1-score": 0.790764222989287,
+            "support": 33662.0
+          },
+          "accuracy": 0.7777545592705167,
+          "macro avg": {
+            "precision": 0.8066460555220398,
+            "recall": 0.8245734318550486,
+            "f1-score": 0.7768920270252611,
+            "support": 52640.0
+          },
+          "weighted avg": {
+            "precision": 0.8587771357576462,
+            "recall": 0.7777545592705167,
+            "f1-score": 0.7807616950635543,
+            "support": 52640.0
+          }
+        },
+        "per_class_error_rates": {
+          "Malicious": {
+            "false_positive_rate": 0.34326540312518566,
+            "false_negative_rate": 0.0075877331647170405
+          },
+          "Normal": {
+            "false_positive_rate": 0.0075877331647170405,
+            "false_negative_rate": 0.34326540312518566
+          }
+        },
+        "confusion_matrix": [
+          [
+            18834,
+            144
+          ],
+          [
+            11555,
+            22107
+          ]
+        ]
+      },
+      "class_labels": [
+        "Malicious",
+        "Normal"
+      ],
+      "training_duration": 9.718507400000817,
+      "data_quality": {
+        "conflicting_vectors": 235,
+        "conflicting_raw_rows": 954,
+        "by_source_role": {
+          "test": {
+            "vectors": 6,
+            "raw_rows": 14
+          },
+          "train": {
+            "vectors": 229,
+            "raw_rows": 940
+          }
+        },
+        "policy": "quarantine",
+        "decision": "Quarantine every occurrence; never choose or manufacture a target label.",
+        "index": "datasets\\processed\\unsw_full_binary\\preparation_index.sqlite3",
+        "raw_rows": {
+          "train": 175341,
+          "test": 82332
+        },
+        "test_overlap_vectors": 1300,
+        "test_overlap_raw_rows": 8535,
+        "unambiguous_duplicate_rows_removed": 94733,
+        "retained_unique_vectors": 153451
+      },
+      "shap_additivity_max_absolute_residual": 4.440892098500626e-15,
+      "registry_id": "23502840-370b-4127-9f19-5f94c7fc46b1"
+    },
+    {
+      "dataset": "unsw_nb15",
+      "classification_type": "binary",
+      "algorithm": "xgboost",
+      "metadata_path": "C:\\VS CODE\\Projects\\New folder\\fusion_1\\trained_models\\unsw_nb15\\xgboost_binary_20261202T074211281688Z\\metadata.json",
+      "counts": {
+        "test": 52640,
+        "train": 80648,
+        "validation": 20163
+      },
+      "metrics": {
+        "accuracy": 0.8236322188449848,
+        "balanced_accuracy": 0.8568819877362353,
+        "precision": 0.8721395234630266,
+        "recall": 0.8236322188449848,
+        "f1": 0.827044128179099,
+        "macro_f1": 0.8210626959128463,
+        "weighted_f1": 0.827044128179099,
+        "roc_auc": 0.9698865048979377,
+        "pr_auc": 0.9687538622202561,
+        "inference_latency_ms": 0.0021272948328326445,
+        "classification_report": {
+          "Malicious": {
+            "precision": 0.6771952913650654,
+            "recall": 0.9760775634945726,
+            "f1-score": 0.7996201329534662,
+            "support": 18978.0
+          },
+          "Normal": {
+            "precision": 0.9820454006169422,
+            "recall": 0.737686411977898,
+            "f1-score": 0.8425052588722264,
+            "support": 33662.0
+          },
+          "accuracy": 0.8236322188449848,
+          "macro avg": {
+            "precision": 0.8296203459910039,
+            "recall": 0.8568819877362353,
+            "f1-score": 0.8210626959128463,
+            "support": 52640.0
+          },
+          "weighted avg": {
+            "precision": 0.8721395234630266,
+            "recall": 0.8236322188449848,
+            "f1-score": 0.827044128179099,
+            "support": 52640.0
+          }
+        },
+        "per_class_error_rates": {
+          "Malicious": {
+            "false_positive_rate": 0.2623135880221021,
+            "false_negative_rate": 0.023922436505427337
+          },
+          "Normal": {
+            "false_positive_rate": 0.023922436505427337,
+            "false_negative_rate": 0.2623135880221021
+          }
+        },
+        "confusion_matrix": [
+          [
+            18524,
+            454
+          ],
+          [
+            8830,
+            24832
+          ]
+        ]
+      },
+      "class_labels": [
+        "Malicious",
+        "Normal"
+      ],
+      "training_duration": 4.152646199996525,
+      "data_quality": {
+        "conflicting_vectors": 235,
+        "conflicting_raw_rows": 954,
+        "by_source_role": {
+          "test": {
+            "vectors": 6,
+            "raw_rows": 14
+          },
+          "train": {
+            "vectors": 229,
+            "raw_rows": 940
+          }
+        },
+        "policy": "quarantine",
+        "decision": "Quarantine every occurrence; never choose or manufacture a target label.",
+        "index": "datasets\\processed\\unsw_full_binary\\preparation_index.sqlite3",
+        "raw_rows": {
+          "train": 175341,
+          "test": 82332
+        },
+        "test_overlap_vectors": 1300,
+        "test_overlap_raw_rows": 8535,
+        "unambiguous_duplicate_rows_removed": 94733,
+        "retained_unique_vectors": 153451
+      },
+      "shap_additivity_max_absolute_residual": 8.344650268554688e-07,
+      "registry_id": "322c3aa8-4f5f-4f26-baba-eddba1ff4330"
+    }
+  ],
+  "caveat": "Full raw files were processed without sampling; metrics cover only retained deduplicated, unambiguous, nonoverlapping holdouts. No operational or independent host/day validation is claimed."
+}

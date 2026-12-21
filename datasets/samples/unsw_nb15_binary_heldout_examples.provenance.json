@@ -1,0 +1,13 @@
+{
+  "dataset": "unsw_nb15",
+  "classification_type": "binary",
+  "is_simulated": false,
+  "derivation": "Normalized measurement values and target copied from actual prepared held-out rows; no data generated.",
+  "prepared_source": "C:\\VS CODE\\Projects\\New folder\\fusion_1\\datasets\\processed\\unsw_full_binary\\test.csv",
+  "prepared_source_sha256": "6495e4700fca20e85aafa94e2ca47b8a96fd17a7f1233a68bd4356fa79ece8e4",
+  "source_csv_rows": [
+    2,
+    18980
+  ],
+  "purpose": "Small functional upload examples; not a representative performance sample."
+}

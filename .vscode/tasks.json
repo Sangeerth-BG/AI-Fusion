@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "Fusion: backend", "type": "shell", "command": "powershell", "args": ["-NoProfile", "-File", "scripts/start_backend.ps1"], "isBackground": true, "problemMatcher": []},
+    {"label": "Fusion: frontend", "type": "shell", "command": "npm.cmd", "args": ["run", "dev"], "options": {"cwd": "${workspaceFolder}/frontend"}, "isBackground": true, "problemMatcher": []},
+    {"label": "Fusion: frontend build", "type": "shell", "command": "npm.cmd", "args": ["run", "build"], "options": {"cwd": "${workspaceFolder}/frontend"}, "group": "build", "problemMatcher": []},
+    {"label": "Fusion: Python tests", "type": "shell", "command": "${workspaceFolder}/.venv/Scripts/python.exe", "args": ["-m", "pytest", "-q"], "group": "test", "problemMatcher": []},
+    {"label": "Fusion: frontend tests", "type": "shell", "command": "npm.cmd", "args": ["test"], "options": {"cwd": "${workspaceFolder}/frontend"}, "group": "test", "problemMatcher": []}
+  ]
+}

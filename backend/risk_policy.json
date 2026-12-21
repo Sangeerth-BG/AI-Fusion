@@ -1,0 +1,9 @@
+{
+  "version": "semester3-v1",
+  "base_scores": {"normal": 0, "benign": 0, "malicious": 65, "dos": 80, "ddos": 85, "bot": 75, "infiltration": 85, "heartbleed": 90, "reconnaissance": 55, "portscan": 55, "exploits": 80, "shellcode": 85, "worms": 85, "backdoor": 85, "generic": 65, "fuzzers": 60, "analysis": 50},
+  "unknown_attack_base": 60,
+  "score_modifier_max": 10,
+  "syn_evidence_modifier": 5,
+  "thresholds": {"Critical": 90, "High": 70, "Medium": 40, "Low": 0},
+  "alert_minimum": 40
+}

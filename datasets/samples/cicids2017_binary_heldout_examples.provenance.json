@@ -1,0 +1,13 @@
+{
+  "dataset": "cicids2017",
+  "classification_type": "binary",
+  "is_simulated": false,
+  "derivation": "Normalized measurement values and target copied from actual prepared held-out rows; no data generated.",
+  "prepared_source": "C:\\VS CODE\\Projects\\New folder\\fusion_1\\datasets\\processed\\cicids_full_binary\\test.csv",
+  "prepared_source_sha256": "241aba5a213b5eb6a42c7ecc78f3dc04b64353b65db1ec435dfa77216e6c2b67",
+  "source_csv_rows": [
+    2,
+    85039
+  ],
+  "purpose": "Small functional upload examples; not a representative performance sample."
+}

@@ -1,0 +1,26 @@
+{
+  "dataset": "cicids2017",
+  "classification_type": "multiclass",
+  "is_simulated": false,
+  "derivation": "Normalized measurement values and target copied from actual prepared held-out rows; no data generated.",
+  "prepared_source": "C:\\VS CODE\\Projects\\New folder\\fusion_1\\datasets\\processed\\cicids_full_multiclass\\test.csv",
+  "prepared_source_sha256": "321d0a389c7bd142d460389800f8294f08d2427e73f3cf9cf0ccffee7f179718",
+  "source_csv_rows": [
+    2,
+    394,
+    25997,
+    28055,
+    62599,
+    63646,
+    64724,
+    65911,
+    65914,
+    65922,
+    485080,
+    503132,
+    503776,
+    504071,
+    504076
+  ],
+  "purpose": "Small functional upload examples; not a representative performance sample."
+}
